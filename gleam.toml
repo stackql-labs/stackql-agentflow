@@ -1,0 +1,14 @@
+name = "agentflow"
+version = "0.1.0"
+target = "erlang"
+licences = ["Apache-2.0"]
+description = "A functional agentic harness on Gleam/BEAM, organised as Mind-World-Conductor."
+
+[dependencies]
+gleam_stdlib = ">= 0.44.0 and < 2.0.0"
+gleam_otp = ">= 0.16.0 and < 2.0.0"
+gleam_erlang = ">= 0.34.0 and < 2.0.0"
+gleam_crypto = ">= 1.4.0 and < 2.0.0"
+
+[dev-dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"
